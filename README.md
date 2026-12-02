@@ -123,6 +123,7 @@ mtksla keys --dir OUT
 - 分析文章：[MTK SLA/DAA 认证机制分析（酷安）](https://www.coolapk.com/feed/75159831)
 - [mtkclient](https://github.com/chaosmaster/mtkclient)：SLA 签名键库与认证思路
 - [Penumbra](https://github.com/shomykohai/penumbra)：exploit 思路参考
+- [LINUX DO](https://linux.do)：开发调试中的交流与反馈
 
 ## License
 
