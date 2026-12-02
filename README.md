@@ -128,3 +128,15 @@ mtksla keys --dir OUT
 ## License
 
 [MIT](LICENSE)
+
+---
+
+<p align="center">
+  <a href="https://linux.do?ref=seal-click" title="Best Community · LINUX DO">
+    <img src="https://linuxdo-seal.cuishushu.com/seals/seal-best-community.svg" width="309" height="95" alt="Best Community · LINUX DO">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://linux.do/">LINUX DO</a> · 新的理想型社区 · Where possible begins.
+</p>
