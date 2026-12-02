@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+_work/
+.omt3/
+qa_extract_out/
+dist/
+build/
+*.egg-info/

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mtksla"
+version = "1.0.0"
+description = "MTK DA 静态分析与 SLA 签名 / DPC 清锁工具"
+requires-python = ">=3.8"
+dependencies = []
+
+[project.scripts]
+mtksla = "mtksla.cli:main"
+
+[tool.setuptools]
+packages = ["mtksla"]
+
+[tool.setuptools.package-data]
+mtksla = ["data_mtkclient_keys.json"]
