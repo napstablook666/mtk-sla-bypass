@@ -1,6 +1,6 @@
 <h1 align="center">mtk-sla-bypass</h1>
 
-<p align="center">MTK 下载代理（DA）静态分析与 SLA 认证工具：离线指纹分析、SLA 签名复现、DPC 清锁 payload 生成与仿真自检。纯 Python 标准库，无第三方依赖。</p>
+<p align="center">MTK 下载代理（DA）静态分析与 SLA 认证工具：离线指纹分析、SLA 签名复现、DPC 清锁 payload 生成与仿真自检。纯 Python 标准库，无第三方依赖。未实机验证，详见「边界说明」。</p>
 
 <p align="center">
   <a href="https://github.com/napstablook666/mtk-sla-bypass/releases/latest"><img src="https://img.shields.io/github/v/release/napstablook666/mtk-sla-bypass?style=flat-square" alt="Release"></a>
@@ -111,6 +111,7 @@ mtksla keys --dir OUT
 退出码：`0` 成功；`1` 一般错误；`2` 参数错误；`3` 无命中；`5` 仿真错误。
 
 ## 边界说明
+- **未在任何实机上跑过完整绕过流程**：指纹分析与 SLA 签名复现在真实 DA 固件（离线）上验证；DPC 清锁 payload 仅经 AArch64 仿真层自检，实机时序、堆布局、guard 页行为均未验证。上实机前自行评估风险，工具不构成刷机建议
 
 - `sign` 的离线自校验路径使用确定性 seed（可复现 roundtrip），实机签名请用键库内真实私钥路径
 - `dpc_base` 命中判据偏弱（页对齐大常量 + 派发点），结论需结合 init 链或串口日志确认；`free_writeback` 输出的是泛化候选列表（`candidate_vas`），动态确认后再用
